@@ -1,0 +1,12 @@
+# Arquivos brutos grandes (cerca de 500 MB): o notebook 01 baixa de novo das fontes oficiais.
+# O catálogo com URL e data da coleta fica versionado.
+dados/brutos/anp/*.csv
+!dados/brutos/catalogo_fontes.csv
+
+# Ambiente e cache
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
