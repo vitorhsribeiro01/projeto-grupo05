@@ -1,0 +1,99 @@
+{
+  "periodo": "jan/2023 a nov/2026",
+  "mes_base": "2026-10",
+  "mes_base_rotulo": "out/2026",
+  "ultimo_mes": "2026-11",
+  "ultimo_mes_rotulo": "nov/2026",
+  "meses": 47,
+  "coletas_go": 87959,
+  "postos_go": 572,
+  "municipios_go": 17,
+  "gasolina_ini": 4.9241,
+  "gasolina_base": 6.4618,
+  "gasolina_ini_real": 5.830624084986043,
+  "gasolina_base_real": 6.4618,
+  "var_nominal": 0.31228041672589923,
+  "var_real": 0.10825186220446725,
+  "inflacao": 0.1840994465965442,
+  "var_real_anual": 0.05523281296061322,
+  "ano_ini": 2023,
+  "ano_fim": 2026,
+  "pico_real_mes": "mai/2026",
+  "pico_real": 6.882538136707553,
+  "r_mesmo_mes": 0.07604431099377859,
+  "r_defasado": 0.023788806605154696,
+  "r_niveis": 0.385225451168998,
+  "var_dolar_total": 0.08918030265156607,
+  "var_gas_total": 0.31942893117524007,
+  "meses_etanol": 29,
+  "meses_etanol_br": 24,
+  "razao_media": 0.6841362825689938,
+  "razao_media_br": 0.7055542362093886,
+  "razao_ultimo": 0.6540711097429583,
+  "economia_media": 0.039310264401417425,
+  "economia_quando_compensa": 0.06370973885746962,
+  "economia_ultimo": 0.06561270036720235,
+  "top5_etanol": 0.6382978723404256,
+  "posicao_media": {
+    "ETANOL": 5.5,
+    "GASOLINA": 10.1,
+    "GASOLINA ADITIVADA": 9.5
+  },
+  "pos_etanol_ultimo": 4,
+  "pos_gasolina_ultimo": 10,
+  "meses_gas_acima_br": 24,
+  "dif_gas_br": -0.008757166386120384,
+  "dif_bandeira": 0.06625686215270565,
+  "ano_recente": 2026,
+  "meses_branca_barata": 43,
+  "meses_bandeira": 47,
+  "var_dolar_ultimo_mes": 0.10432019339493892,
+  "var_gas_ultimo_mes": 0.005447398557677285,
+  "amplitude_mun_sem_menor": 0.40828731665228624,
+  "mun_segundo": "FORMOSA",
+  "mun_barato": "GOIATUBA",
+  "mun_barato_preco": 5.887155963302753,
+  "mun_caro": "MINEIROS",
+  "mun_caro_preco": 6.710655737704918,
+  "amplitude_mun": 0.8234997744021646,
+  "etanol_go_ultimo": 4.2495,
+  "gasolina_go_ultimo": 6.497,
+  "gasolina_br_ultimo": 6.499625397535281,
+  "conclusoes": [
+    {
+      "hipotese": "H1: gasolina real pelo menos 5% mais cara que em jan/2023",
+      "numero": "real +10,8% de ponta a ponta; média anual +5,5% (2023 -> 2026)",
+      "status": "confirmada"
+    },
+    {
+      "hipotese": "H2: correlação dólar × gasolina de pelo menos 0,5",
+      "numero": "r = 0,08 (mesmo mês) e 0,02 (1 mês depois)",
+      "status": "refutada"
+    },
+    {
+      "hipotese": "H3: etanol compensa (razão < 0,70) em mais da metade dos meses",
+      "numero": "29 de 47 meses; razão média 0,684",
+      "status": "confirmada"
+    },
+    {
+      "hipotese": "H4a: etanol de GO entre os 5 mais baratos em 80%+ dos meses",
+      "numero": "64% dos meses; posição média 5,5",
+      "status": "refutada"
+    },
+    {
+      "hipotese": "H4b: gasolina de GO acima da média do Brasil na maioria dos meses",
+      "numero": "24 de 47 meses; diferença média R$ -0,009",
+      "status": "inconclusiva"
+    },
+    {
+      "hipotese": "H5a: bandeira branca pelo menos R$ 0,10 mais barata",
+      "numero": "diferença média R$ 0,066 por litro; a branca foi mais barata em 43 de 47 meses",
+      "status": "refutada"
+    },
+    {
+      "hipotese": "H5b: diferença entre municípios acima de R$ 0,50",
+      "numero": "amplitude R$ 0,82 (Goiatuba × Mineiros, 2026)",
+      "status": "confirmada"
+    }
+  ]
+}

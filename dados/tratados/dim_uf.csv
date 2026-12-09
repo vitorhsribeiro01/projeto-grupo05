@@ -1,0 +1,28 @@
+uf_sigla,uf_codigo_ibge,uf_nome,regiao_sigla,regiao_nome
+AC,12,Acre,N,Norte
+AL,27,Alagoas,NE,Nordeste
+AP,16,Amapá,N,Norte
+AM,13,Amazonas,N,Norte
+BA,29,Bahia,NE,Nordeste
+CE,23,Ceará,NE,Nordeste
+DF,53,Distrito Federal,CO,Centro-Oeste
+ES,32,Espírito Santo,SE,Sudeste
+GO,52,Goiás,CO,Centro-Oeste
+MA,21,Maranhão,NE,Nordeste
+MT,51,Mato Grosso,CO,Centro-Oeste
+MS,50,Mato Grosso do Sul,CO,Centro-Oeste
+MG,31,Minas Gerais,SE,Sudeste
+PA,15,Pará,N,Norte
+PB,25,Paraíba,NE,Nordeste
+PR,41,Paraná,S,Sul
+PE,26,Pernambuco,NE,Nordeste
+PI,22,Piauí,NE,Nordeste
+RJ,33,Rio de Janeiro,SE,Sudeste
+RN,24,Rio Grande do Norte,NE,Nordeste
+RS,43,Rio Grande do Sul,S,Sul
+RO,11,Rondônia,N,Norte
+RR,14,Roraima,N,Norte
+SC,42,Santa Catarina,S,Sul
+SP,35,São Paulo,SE,Sudeste
+SE,28,Sergipe,NE,Nordeste
+TO,17,Tocantins,N,Norte
